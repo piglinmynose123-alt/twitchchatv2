@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "twitchghosts",
+  "version": "${version}",
+  "name": "Twitch Ghost Chat",
+  "description": "Shows your Twitch chat messages as floating ghost text in the world.",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.twitchghosts.TwitchGhostsClient"]
+  },
+  "accessWidener": "twitchghosts.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
